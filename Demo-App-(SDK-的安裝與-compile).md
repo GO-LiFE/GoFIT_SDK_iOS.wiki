@@ -16,7 +16,7 @@
 - 此 SDK 內附一支 Demo App，用來展示上述所列各項 API 使用方法，App 頁面方為三大區塊：
     - ![此 SDK 內附一支 Demo App，用來展示上述所列各項 API 使用方法。](https://i.imgur.com/Zd1etlM.png)
     - SDK
-        - 用來 init SDK，開啟 app 後須先執行此功能
+        - 用來 initialize SDK，開啟 app 後須先執行此功能
     - BLE FUNCTION
         - 分為以下功能
             1. [Scan Device] (./api_spec#scan-device)  

@@ -19,26 +19,26 @@
         - 用來 initialize SDK，開啟 app 後須先執行此功能
     - BLE FUNCTION
         - 分為以下功能
-            1. [Scan Device] (./api_spec#scan-device)  
+            1. [Scan Device](./GoFIT-SDK-iOS-Application-Programming-Interface-Specifications#scan-device)  
                 - 會有 spinner 出現，約 10 秒後回傳掃描結果
-            2. [New Pairing] (./api_spec#new-pairing-device)
+            2. [New Pairing](./GoFIT-SDK-iOS-Application-Programming-Interface-Specifications#new-pairing-device)
                 - 新配對 Scan Device 中 RSSI 最強的裝置，不帶有配對碼的連線方式
-            3. [Connect Device] (./api_spec#connect-device)
+            3. [Connect Device](./GoFIT-SDK-iOS-Application-Programming-Interface-Specifications#connect-device)
                 - 適合已配對完成之裝置，若有可連線裝置，欄位旁邊會顯示四位數配對碼
-            4. [Device Setting] (./api_spec#device-settings)
+            4. [Device Setting](./GoFIT-SDK-iOS-Application-Programming-Interface-Specifications#device-settings)
                 - 請依欲設定項目號碼操作
                 - 每一項目皆有提示設定格式輸入方式
                 - 完成輸入格式後，輸入 `999` 開始設定裝置
-            5. [Get Fitness Data] (./api_spec#get-fitness-data)
+            5. [Get Fitness Data](./GoFIT-SDK-iOS-Application-Programming-Interface-Specifications#get-fitness-data)
                 - 會有 progress value 顯示，為一累計值
                 - SDK 會過濾無效資料，累計值不一定相等於最後回傳個數
-            6. [Clear Data] (./api_spec#clear-data)
+            6. [Clear Data](./GoFIT-SDK-iOS-Application-Programming-Interface-Specifications#clear-data)
                 - 執行 Get Fitness Data 後，再執行此 function 可清除已同步資料
-            7. [Device Data Initialization] (./api_spec#device-data-initialization)
+            7. [Device Data Initialization](./GoFIT-SDK-iOS-Application-Programming-Interface-Specifications#device-data-initialization)
                 - 清除裝置螢幕上之步數資料
-            8. [Device Firmware Update] (./api_spec#device-firmware-update)
+            8. [Device Firmware Update](./GoFIT-SDK-iOS-Application-Programming-Interface-Specifications#device-firmware-update)
                 - 執行韌體升級，會有 progress value，以百分比表示
-            9. [Device Disconnect] (./api_spec#disconnect-device)
+            9. [Device Disconnect](./GoFIT-SDK-iOS-Application-Programming-Interface-Specifications#disconnect-device)
                 - 將當前連線裝置斷線，以便下一個裝置連線
 
         - 因本 SDK 非 reentrant，非 multi-threaded 使用，所以建議的 API 操作流程為 :
@@ -57,13 +57,13 @@
             1. UUID
                 - 顯示目前掃描到 RSSI 最強之裝置
                 - 也是 Connect Device 的目標
-            2. [Connect Status](./api_spec#check-device-connection-status)
+            2. [Connect Status](./GoFIT-SDK-iOS-Application-Programming-Interface-Specifications#check-device-connection-status)
                 - 顯示已連線或未連線
-            3. [Battery](./api_spec#get-device-battery-level)
+            3. [Battery](./GoFIT-SDK-iOS-Application-Programming-Interface-Specifications#get-device-battery-level)
                 - 顯示電量
-            4. [MAC Address](./api_spec#get-device-mac-address)
+            4. [MAC Address](./GoFIT-SDK-iOS-Application-Programming-Interface-Specifications#get-device-mac-address)
                 - 顯示 MAC Address
-            5. [SN](./api_spec#get-device-serial-number)
+            5. [SN](./GoFIT-SDK-iOS-Application-Programming-Interface-Specifications#get-device-serial-number)
                 - 顯示裝置序號
-            6. [FW Version](./api_spec#get-device-firmware-version)
+            6. [FW Version](./GoFIT-SDK-iOS-Application-Programming-Interface-Specifications#get-device-firmware-version)
                 - 顯示韌體版本

@@ -12,7 +12,7 @@
 
 4. 然後就可以 build Demo App 囉!!! Good Luck!!! :+1: 
 
-## App
+## Demo App
 - 此 SDK 內附一支 Demo App，用來展示上述所列各項 API 使用方法，App 頁面方為三大區塊：
     - ![此 SDK 內附一支 Demo App，用來展示上述所列各項 API 使用方法。](https://i.imgur.com/Zd1etlM.png)
     - SDK

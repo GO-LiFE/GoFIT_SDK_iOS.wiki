@@ -1,5 +1,5 @@
 # Demo App 
-此 SDK 內附一支 Demo App，用來展示各項 API 使用方法。
+此 SDK 內附一支 Demo App，用來展示各項 API 使用方法。含 source code :grin: 方便您上手。:+1: 
 
 ## 安裝
 

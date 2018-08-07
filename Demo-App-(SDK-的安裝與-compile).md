@@ -10,14 +10,7 @@
 3. 確認 Linked Frameworks and Libraries 有加入 `libGoFIT_SDK.a`、`libz.tbd`、`libxml2.tbd`
     - ![確認 Linked Frameworks and Libraries 有加入 `libGoFIT_SDK.a`、`libz.tbd`、`libxml2.tbd`](https://i.imgur.com/lM9a9sW.png)
 
-3. `#import "GoFIT_SDK.h"` 即可使用 
-
-4. SDK Certificate : 本 SDK 需搭配 certificate 檔案來認證使用權，certificate 內容為一 Base64 encoded string，已包含在 EmbededFiles 中，再經由 App 讀入字串，以下為範例程式：
-   
-    ```c
-    // read SDK certificate from file  
-    NSString *crt = [NSString stringWithContentsOfFile:[[NSBundle mainBundle] pathForResource:@"client_cert" ofType:@"crt"] encoding:NSUTF8StringEncoding error:nil];
-    ```
+4. 然後就可以 build Demo App 囉!!! Good Luck!!! :+1: 
 
 ## App
 - 此 SDK 內附一支 Demo App，用來展示上述所列各項 API 使用方法，App 頁面方為三大區塊：

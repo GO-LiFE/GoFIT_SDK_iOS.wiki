@@ -1,7 +1,7 @@
 # Demo App 
 此 SDK 內附一支 Demo App，用來展示各項 API 使用方法。
 
-# 安裝
+## 安裝
 
 1. 從 [本 project 的 release 區](https://github.com/GO-LiFE/GoFIT_SDK_iOS/releases) 下載對應版本的 `libGoFIT_SDK.a`，置入子目錄 `GoFIT_SDK/GoFIT_SDK` 下 (i.e., 與 `GoFIT_SDK.h` 位於同一層目錄內)，並請記得將之新增到 Xcode 專案中。
 
@@ -19,7 +19,7 @@
     NSString *crt = [NSString stringWithContentsOfFile:[[NSBundle mainBundle] pathForResource:@"client_cert" ofType:@"crt"] encoding:NSUTF8StringEncoding error:nil];
     ```
 
-# App
+## App
 - 此 SDK 內附一支 Demo App，用來展示上述所列各項 API 使用方法，App 頁面方為三大區塊：
     - ![此 SDK 內附一支 Demo App，用來展示上述所列各項 API 使用方法。](https://i.imgur.com/Zd1etlM.png)
     - SDK

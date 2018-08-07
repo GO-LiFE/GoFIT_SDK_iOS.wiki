@@ -3,7 +3,7 @@
 
 ## 安裝
 
-1. 從 [本 project 的 release 區](../../releases) 下載對應版本的 `libGoFIT_SDK.a`，置入子目錄 `GoFIT_SDK_Demo/GoFIT_SDK` 下 (i.e., 與 `GoFIT_SDK.h` 位於同一層目錄內)，並請記得將之新增到 Xcode 專案中。
+1. 從 [本 project 的 release 區](../releases) 下載對應版本的 `libGoFIT_SDK.a`，置入子目錄 `GoFIT_SDK_Demo/GoFIT_SDK` 下 (i.e., 與 `GoFIT_SDK.h` 位於同一層目錄內)，並請記得將之新增到 Xcode 專案中。
 
 2. 請將您收到的授權檔案 `client_cert.crt`，置入子目錄 `GoFIT_SDK_Demo/GoFIT_SDK/EmbededFiles` 下 (同時，如果您有收到 firmware 的 OTA 更新 image (*.hex 檔案，與伴隨的 binary_list.json 檔案)，則也請連同一起放置於該目錄下)，並請記得將之新增到 Xcode 專案中。
 

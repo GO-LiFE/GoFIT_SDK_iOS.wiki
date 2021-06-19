@@ -14,7 +14,7 @@
 4. 然後就可以 build Demo App 囉!!! Good Luck!!! :+1: 
 
 5. 請注意：如果您的 Target Devices 是 iOS 13.x 以上，請在 Xcode 專案裡面的 Info.plist 中，新增一組 String Type 的 Key "NSBluetoothAlwaysUsageDescription", 才能順利執行。 
-    - ![(Example) Key : "Privacy – Bluetooth Always Usage Description", Value : "This Demo App Need BLE Compatible devices"](https://i.imgur.com/a/az4CM8q)
+    - ![(Example) Key : "Privacy – Bluetooth Always Usage Description", Value : "This Demo App Need BLE Compatible devices"](https://i.imgur.com/iAfMWhE.png)
 ```
 	<key>NSBluetoothAlwaysUsageDescription</key>
 	<string>This Demo App Need BLE Compatible devices</string>
